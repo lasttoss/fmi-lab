@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+fmus/
+.pytest_cache/
