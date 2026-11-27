@@ -1,3 +1,7 @@
+.PHONY: verify
+verify:            ## preflight + test gate (chạy trước khi báo done)
+	@bash scripts/verify.sh
+
 .PHONY: fmus test demo api
 fmus:
 	python3 tools/fetch_fmus.py
